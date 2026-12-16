@@ -13,6 +13,8 @@
 
 
 ```bash
+wget -qO- https://hashicorp-releases.yandexcloud.net/terraform/ | grep -o 'href="[^"]*"' | head -20  # Сначала проверить, какие версии доступны в каталоге
+
 cd Downloads                              # Переходит в папку Downloads
 
 wget https://hashicorp-releases.yandexcloud.net/terraform/1.16.0/terraform_1.16.0_linux_amd64.zip  # Скачивает архив Terraform версии 1.16.0 для Linux x86-64 с зеркала Yandex Cloud в текущую директорию
