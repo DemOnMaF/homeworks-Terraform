@@ -12,8 +12,16 @@
 ![image](img/01.png)
 
 
-```yaml
+```bash
+cd Downloads                              # Переходит в папку Downloads
 
+wget https://hashicorp-releases.yandexcloud.net/terraform/1.16.0/terraform_1.16.0_linux_amd64.zip  # Скачивает архив Terraform версии 1.16.0 для Linux x86-64 с зеркала Yandex Cloud в текущую директорию
+
+unzip terraform_1.16.0_linux_amd64.zip    # Распаковывает скачанный архив в текущую директорию.
+
+sudo mv terraform /usr/local/bin/         # Перемещает распакованный бинарник terraform в системную директорию /usr/local/bin/
+
+terraform --version                       # Проверка: запускает Terraform с флагом версии.
 ```
 
 </details>
