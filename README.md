@@ -21,6 +21,10 @@ wget https://hashicorp-releases.yandexcloud.net/terraform/1.16.0/terraform_1.16.
 
 unzip terraform_1.16.0_linux_amd64.zip    # Распаковывает скачанный архив в текущую директорию.
 
+which terraform                           # Показывает куда установлен Terraform обычно /usr/local/bin/terraform
+
+sudo rm -rf /usr/local/bin/terraform           # Удаляет файл Terraform из системной директории /usr/local/bin/
+
 sudo mv terraform /usr/local/bin/         # Перемещает распакованный бинарник terraform в системную директорию /usr/local/bin/
 
 terraform --version                       # Проверка: запускает Terraform с флагом версии.
