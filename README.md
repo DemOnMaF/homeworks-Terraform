@@ -28,7 +28,9 @@ sudo rm -rf /usr/local/bin/terraform           # Удаляет файл Terrafo
 sudo mv terraform /usr/local/bin/         # Перемещает распакованный бинарник terraform в системную директорию /usr/local/bin/
 
 terraform --version                       # Проверка: запускает Terraform с флагом версии.
+
 ```
+[Terraform Registry](https://registry.terraform.io/)
 
 </details>
 
